@@ -25,6 +25,7 @@ export type Database = {
           task: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deleted_at?: string | null
@@ -62,6 +63,7 @@ export type Database = {
           output_tokens: number | null
           success: boolean | null
         }
+        ComputedFields: never
         Insert: {
           call_type: string
           case_id?: string | null
@@ -126,6 +128,7 @@ export type Database = {
           user_id: string | null
           validation_passed: boolean
         }
+        ComputedFields: never
         Insert: {
           confianca?: string | null
           cost_usd?: number | null
@@ -171,6 +174,7 @@ export type Database = {
           task: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           count?: number
           day?: string
@@ -198,6 +202,7 @@ export type Database = {
           reviewed_by: string | null
           status: string | null
         }
+        ComputedFields: never
         Insert: {
           case_id?: string | null
           content?: string | null
@@ -252,6 +257,7 @@ export type Database = {
           ocr_extracted_at: string | null
           uploaded_at: string | null
         }
+        ComputedFields: never
         Insert: {
           case_id?: string | null
           doc_type?: string | null
@@ -317,6 +323,7 @@ export type Database = {
           vara: string | null
           wizard_step: number | null
         }
+        ComputedFields: never
         Insert: {
           ai_classification?: Json | null
           card_number?: string | null
@@ -405,6 +412,7 @@ export type Database = {
           team_size: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -436,6 +444,7 @@ export type Database = {
           plan: string
           trial_ends_at: string | null
         }
+        ComputedFields: never
         Insert: {
           cnpj?: string | null
           created_at?: string | null
@@ -464,6 +473,7 @@ export type Database = {
           oab_state: string | null
           role: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           full_name: string
@@ -501,6 +511,7 @@ export type Database = {
           plan_tier: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id: string
@@ -536,6 +547,7 @@ export type Database = {
           situacao: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -575,7 +587,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      current_law_firm_id: { Args: never; Returns: string }
+      current_law_firm_id: { Args: Record<PropertyKey, never>; Returns: string }
       increment_rate_limit: {
         Args: {
           p_day: string
